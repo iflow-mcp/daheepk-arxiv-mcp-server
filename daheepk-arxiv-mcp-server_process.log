@@ -1,1 +1,12 @@
 [2026-01-07 10:11:11] [SUCCESS] 获取项目: 项目已克隆到本地 /Users/jiashuowang/MCPs/提示词项目/iflow_auto_import/data/daheepk-arxiv-mcp-server
+[2026-01-07 10:15:41] [WARNING] 步骤4-推送iflow分支: 推送到iflow-mcp组织失败，权限被拒绝(403)，继续执行后续步骤
+[2026-01-07 10:16:35] [SUCCESS] 步骤5-上传官方仓库: Python包 iflow_mcp_daheepk_arxiv_paper_mcp-0.1.2 成功上传到PyPI
+[2026-01-07 10:16:57] [SUCCESS] 步骤6-安全流水线验证: pipeline_runner.py已在后台启动(terminal_id: 134)
+[2026-01-07 10:18:02] [SUCCESS] 第二阶段步骤1-文档生成: daheepk-arxiv-mcp-server_request_body.json 已生成
+[2026-01-07 10:18:04] [SUCCESS] 第二阶段步骤2-Logo提示词生成: logo_prompt.txt 已生成
+[2026-01-07 10:19:28] [SUCCESS] 第二阶段步骤3-校验阶段: 文件存在且格式正确，name长度24字符
+[2026-01-07 10:21:10] [SUCCESS] 第三阶段步骤1-远程L1验证: remote_l1.py已在后台启动(terminal_id: 143)
+[2026-01-07 10:21:29] [SUCCESS] 第三阶段步骤2-API上传完成: ID=5021, Facade=MCP-CN-PRE-5XZNYTT
+[2026-01-07 10:21:49] [SUCCESS] 第三阶段步骤3-生成logo并下载: logo_download.py已在后台启动(terminal_id: 148)
+[2026-01-07 10:22:10] [SUCCESS] 第三阶段步骤4-LOGO API上传: Logo已成功上传，URL=https://iflow-mcp-cn.oss-cn-zhangjiakou.aliyuncs.com/logo/MCP-CN-PRE-5XZNYTT.jpg
+[2026-01-07 10:22:13] [SUCCESS] ========== 所有阶段完成 ==========

@@ -1,0 +1,43 @@
+Installed 42 packages in 198ms
+서버 시작...
+[01/07/26 10:21:43] INFO     Processing request of type            server.py:713
+                             ListToolsRequest                                   
+서버 종료됨.
+⏰ 等待2分钟后开始执行...
+🎯 配置文件: /Users/jiashuowang/MCPs/提示词项目/iflow_auto_import/data/daheepk-arxiv-mcp-server/daheepk-arxiv-mcp-server_request_body.json
+🎯 结果CSV文件: /Users/jiashuowang/MCPs/提示词项目/iflow_auto_import/process_result/daheepk-arxiv-mcp-server_process_result.csv
+🔧 最大并发服务器数: 3
+🚀 MCP服务器L1测试工具
+📊 配置: 最大并发服务器数=3
+================================================================================
+使用本地配置文件: /Users/jiashuowang/MCPs/提示词项目/iflow_auto_import/data/daheepk-arxiv-mcp-server/daheepk-arxiv-mcp-server_request_body.json
+结果将更新到CSV文件: /Users/jiashuowang/MCPs/提示词项目/iflow_auto_import/process_result/daheepk-arxiv-mcp-server_process_result.csv
+
+处理配置文件: /Users/jiashuowang/MCPs/提示词项目/iflow_auto_import/data/daheepk-arxiv-mcp-server/daheepk-arxiv-mcp-server_request_body.json
+============================================================
+  ✅ 成功加载本地文件: /Users/jiashuowang/MCPs/提示词项目/iflow_auto_import/data/daheepk-arxiv-mcp-server/daheepk-arxiv-mcp-server_request_body.json
+  ✅ 获取到serverConfig
+  📋 找到 1 个MCP服务器配置
+
+  🧪 测试服务器: arXivPaper
+  🚀 启动命令: uvx --from iflow-mcp_daheepk_arxiv-paper-mcp arxiv-paper-mcp
+  🔄 初始化MCP会话...
+  ✅ MCP会话初始化成功
+  📋 服务器信息: arXiv 연구 도우미 v1.25.0
+  🔍 测试 list_tools...
+  ✅ 成功获取到 4 个工具
+  📋 工具列表:
+    1. scrape_recent_category_papers: [크롤링] 특정 카테고리의 'recent' 페이지를 스크랩하여 최신 논문 목록을 가져옵니다.
+    2. search_papers: 키워드로 arXiv 논문을 검색합니다.
+    3. get_paper_info: 논문 ID로 상세 정보를 가져옵니다.
+    4. analyze_trends: 특정 카테고리의 최신 트렌드를 분석합니다.
+  📊 配置文件测试结果: success
+  ✅ 已更新CSV文件中 1 行数据的status字段为: success
+
+📊 测试结果摘要 (共 1 个服务器)
+================================================================================
+✅ arXivPaper (4 工具) - arXiv 연구 도우미 v1.25.0
+
+成功率: 1/1 (100.0%)
+
+✅ L1测试完成，测试成功
